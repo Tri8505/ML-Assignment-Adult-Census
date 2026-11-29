@@ -100,7 +100,7 @@ CO3117_BTL_2352618_2353149_2353229/
 
 ## Kết quả
 
-Kết quả trên 16.281 mẫu thuộc tập test chính thức của UCI Adult, lấy từ output đã lưu trong [notebook](notebooks/main_pipeline.ipynb), khớp với Bảng 11 trong [báo cáo](reports/Report_AdultCensus.pdf):
+Kết quả trên 16.281 mẫu thuộc tập test chính thức của UCI Adult, lấy từ output đã lưu trong [notebook](notebooks/main_pipeline.ipynb), khớp với Bảng 11 trong [báo cáo](reports/CO3117_BTL_2352618_2353149_2353229.pdf):
 
 | Mô hình | Accuracy | Macro-F1 | F1 lớp >50K | ROC-AUC | Average Precision |
 |---|---:|---:|---:|---:|---:|

@@ -3,11 +3,11 @@
 ## Thông tin môn học
 
 - Môn học: Học máy
-- Mã môn học: <điền>
+- Mã môn học: CO3117
 - Học kỳ: I
 - Năm học: 2026–2027
-- Giảng viên hướng dẫn: <điền>
-- Nhóm: <điền>
+- Giảng viên hướng dẫn: TS. Trương Vĩnh Lân
+- Nhóm: 4-A01
 
 ## Thành viên
 

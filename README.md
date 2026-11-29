@@ -76,7 +76,7 @@ Phiên bản thư viện thực tế được ghi trong environment.json.
 ## Cấu trúc thư mục
 
 ```text
-ML-Assignment-Adult-Census/
+CO3117_BTL_2352618_2353149_2353229/
 ├── README.md
 ├── requirements.txt
 ├── notebooks/
@@ -89,7 +89,7 @@ ML-Assignment-Adult-Census/
 │   ├── traditional_models.py
 │   └── deep_learning_models.py
 ├── reports/
-│   └── Report_AdultCensus.pdf
+│   └── CO3117_BTL_2352618_2353149_2353229.pdf
 └── features/
     ├── X_train_cfg1.npy
     ├── X_test_cfg1.npy

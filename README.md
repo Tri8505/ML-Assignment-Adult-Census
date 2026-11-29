@@ -120,5 +120,5 @@ Mô hình học sâu sử dụng bộ tiền xử lý riêng.
 ## Liên kết
 
 - [Colab notebook](https://colab.research.google.com/github/Tri8505/ML-Assignment-Adult-Census/blob/main/notebooks/main_pipeline.ipynb)
-- [Báo cáo PDF](reports/Report_AdultCensus.pdf)
+- [Báo cáo PDF](reports/CO3117_BTL_2352618_2353149_2353229.pdf)
 - [Mã nguồn](https://github.com/Tri8505/ML-Assignment-Adult-Census)
